@@ -1,0 +1,46 @@
+            <!-- Hero Content -->
+        <div class="hero-content">
+            <h1>Find your <span class="highlight">perfect stay</span></h1>
+            <p>Discover hand-picked hotels, resorts &amp; homes — book with confidence.</p>
+
+            <div class="trust-badges">
+                <span class="badge"><i class="fas fa-shield-alt"></i> Best price guarantee</span>
+                <span class="badge"><i class="fas fa-lock"></i> Secure booking</span>
+                <span class="badge"><i class="fas fa-headset"></i> 24/7 support</span>
+                <span class="badge"><i class="fas fa-star"></i> 4.8/5 average rating</span>
+            </div>
+
+            <!-- Desktop Form (visible on large screens) -->
+            <form class="search-form desktop-form" id="searchForm">
+                <div class="form-group">
+                    <label for="destination"><i class="fas fa-map-pin"></i> Destination</label>
+                    <input type="text" id="destination" placeholder="City, resort, or area" value="Paris" />
+                </div>
+                <div class="form-group">
+                    <label for="checkin"><i class="fas fa-calendar-alt"></i> Check-in</label>
+                    <input type="date" id="checkin" />
+                </div>
+                <div class="form-group">
+                    <label for="checkout"><i class="fas fa-calendar-alt"></i> Check-out</label>
+                    <input type="date" id="checkout" />
+                </div>
+                <div class="form-group">
+                    <label for="guests"><i class="fas fa-users"></i> Guests</label>
+                    <select id="guests">
+                        <option value="1">1 Guest</option>
+                        <option value="2" selected>2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5+ Guests</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-search" id="searchBtn">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </form>
+
+            <!-- Mobile: Book Now Button -->
+            <button class="mobile-book-btn" id="mobileBookBtn">
+                <i class="fas fa-calendar-plus"></i> Book Now
+            </button>
+        </div>
